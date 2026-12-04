@@ -48,9 +48,10 @@ const checkWinner = (d) =>{
     if(pos1Val === pos2Val && pos2Val === pos3Val){
         showWinner(pos1Val);
     }
+     else if(d==9){msg.innerText = `Game is Draw`;}
   }
   }
-  if(d==9){msg.innerText = `Game is Draw`;}
+ 
 }
 
 resetBtn.addEventListener("click", () => {
